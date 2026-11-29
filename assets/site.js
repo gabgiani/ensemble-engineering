@@ -1,5 +1,13 @@
 document.documentElement.classList.add("js");
 (function(){
+  var nav=document.querySelector("nav"),b=nav&&nav.querySelector(".menubtn");
+  if(!b)return;
+  function set(open){nav.classList.toggle("open",open);b.setAttribute("aria-expanded",open?"true":"false");b.textContent=open?"✕":"☰"}
+  b.addEventListener("click",function(){set(!nav.classList.contains("open"))});
+  nav.addEventListener("click",function(e){var a=e.target.closest("#menu a");if(a)set(false)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)});
+})();
+(function(){
   var tabs=[].slice.call(document.querySelectorAll(".tab")),panels=[].slice.call(document.querySelectorAll(".tabpanel"));
   if(!tabs.length)return;
   function show(name){

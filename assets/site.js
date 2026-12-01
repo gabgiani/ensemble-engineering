@@ -32,3 +32,33 @@ document.documentElement.classList.add("js");
   track.addEventListener("scroll",function(){var w=track.clientWidth;var n=Math.round(track.scrollLeft/w);if(n!==i&&n>=0&&n<slides.length){i=n;mark();}},{passive:true});
   mark();
 })();
+(function(){
+  var f=document.getElementById("orgform");
+  if(!f)return;
+  // la copia en GitHub Pages no tiene servidor: se completa en el sitio
+  if(/github\.io$/.test(location.hostname)){location.replace("https://ensemble.dafonet.com/contact.html");return;}
+  // el servidor vuelve a comprobarlo, con la lista completa
+  var personal=/^(gmail|googlemail|hotmail|outlook|live|msn|yahoo|ymail|rocketmail|icloud|aol|proton|protonmail|gmx|yandex|tutanota|tuta|fastmail|yopmail)(\.[a-z]{2,3}){1,2}$|^(me\.com|mac\.com|mail\.com|zoho\.com|qq\.com|163\.com|126\.com|pm\.me|hey\.com|mail\.ru|web\.de)$/;
+  var button=f.querySelector("button"),status=f.querySelector(".formstatus"),el=f.elements;
+  function say(text,good){status.textContent=text;status.className="formstatus "+(good?"good":"bad");}
+  button.disabled=false;
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!f.reportValidity())return;
+    var email=el.email.value.trim().toLowerCase();
+    if(personal.test(email.split("@").pop()))return say("Use your work email: personal addresses are not accepted.");
+    if(el.role.value.trim().length<2&&!el.field.value)return say("Tell us your role or your engineering field.");
+    var body={};
+    ["name","company","email","phone","size","role","field","message","website"].forEach(function(n){body[n]=el[n].value});
+    body.consent=el.consent.checked;
+    button.disabled=true;say("Sending…",true);
+    fetch("/api/contact/organization",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){
+      return r.json().catch(function(){return {}}).then(function(data){
+        if(r.ok&&data.ok){f.reset();say(data.message,true);return;}
+        button.disabled=false;
+        var why=data.error||"we could not send your details";
+        say(why.charAt(0).toUpperCase()+why.slice(1)+".");
+      });
+    }).catch(function(){button.disabled=false;say("Could not send. Please try again, or write to hello@dafo.ai.");});
+  });
+})();

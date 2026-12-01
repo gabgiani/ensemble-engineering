@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizations — Ensemble</title>
+<meta name="description" content="Ask DAFO to contact your organization about Ensemble.">
+<meta property="og:title" content="Organizations — Ensemble"><meta property="og:description" content="Ask DAFO to contact your organization about Ensemble."><meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<nav><div class="wrap">
+  <a class="logo" href="index.html"><img src="img/logo.png" alt="" width="28" height="28">Ensemble</a>
+  <ul id="menu">
+    <li class="has-mega"><a href="index.html#explore" aria-haspopup="true">Platform <span class="caret">▾</span></a><div class="mega"><div class="mega-in"><div><h4>Digital twin</h4><a href="use-cases/factory-digital-twin.html">Factory Digital Twin</a><a href="use-cases/plant-energy.html">Power and Installations</a><a href="use-cases/robot-design.html">Robot Design</a><a href="use-cases/motion-capture.html">Motion Capture</a></div><div><h4>Collaborative</h4><a href="use-cases/design-reviews.html">Design Reviews</a><a href="use-cases/customer-collaboration.html">Customer Collaboration</a><a href="use-cases/supplier-collaboration.html">Supplier Collaboration</a><a href="how-it-works.html#shared">Shared Workspaces</a></div><div><h4>Visual</h4><a href="use-cases/assembly-walkthrough.html">Assembly Walkthrough</a><a href="use-cases/native-cad-files.html">Native CAD Files</a><a href="use-cases/sketch-to-3d.html">Sketch to 3D</a><a href="use-cases/sketch-to-schematic.html">Sketch to Schematic</a><a href="use-cases/showcase-presentations.html">Showcase Presentations</a><a href="use-cases/design-comparison.html">Design Comparison</a></div><div><h4>Engineering</h4><a href="use-cases/drawing-check.html">Drawing Check</a><a href="use-cases/design-simulation.html">Design Simulation</a><a href="use-cases/schematics-and-simulation.html">Schematics and Simulation</a><a href="use-cases/electrical-documentation.html">Electrical Documentation</a><a href="use-cases/manufacturability-analysis.html">Manufacturability Analysis</a><a href="use-cases/cost-reduction.html">Cost Reduction</a><a href="use-cases/versioning.html">Versioning</a><a href="use-cases/compliance-and-audit.html">Compliance and Audit</a></div><div><h4>For teams</h4><a href="roles/design.html">Design</a><a href="roles/manufacturing.html">Manufacturing</a><a href="roles/purchasing.html">Purchasing</a><a href="organizations/enterprise.html">Enterprise</a><a href="organizations/education.html">Education</a><a href="on-premise.html">On-premise</a></div></div></div></li>
+    <li><a href="use-cases/factory-digital-twin.html">Digital twin</a></li>
+    <li><a href="features.html">Features</a></li>
+    <li><a href="how-it-works.html">How it works</a></li>
+    <li><a href="on-premise.html">On-premise</a></li>
+    <li><a href="vr-cad-analysis.html">VR</a></li>
+    <li><a href="web.html">Web</a></li>
+    <li><a href="download.html">Download</a></li>
+  </ul>
+  <a class="btn ask" href="web.html#request">Request access</a>
+  <a class="btn primary" href="download.html">Get Ensemble</a>
+  <button class="menubtn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu">☰</button>
+</div></nav>
+<header class="hero small"><div class="wrap">
+  <span class="pill">Organizations</span>
+  <h1>Tell us about <span>your organization.</span></h1>
+  <p class="lead">Leave your work details and we will contact you about organization licences and on-premise.</p>
+</div></header>
+<section><div class="wrap">
+<form id="orgform" class="orgform card">
+  <label>Your name<input name="name" required minlength="2" maxlength="100" autocomplete="name"></label>
+  <label>Company or organization<input name="company" required minlength="2" maxlength="120" autocomplete="organization"></label>
+  <label>Work email<input name="email" type="email" required maxlength="254" autocomplete="email"><small>Personal addresses (Gmail, Hotmail, Outlook and similar) are not accepted.</small></label>
+  <label>Phone<input name="phone" type="tel" required minlength="7" maxlength="40" autocomplete="tel"><small>With the country code.</small></label>
+  <label>Organization size<select name="size" required><option value="">Choose…</option><option value="1-10">1–10 people</option><option value="11-50">11–50 people</option><option value="51-200">51–200 people</option><option value="201-1000">201–1000 people</option><option value="1000+">More than 1000 people</option></select></label>
+  <label>Your role<input name="role" maxlength="100" autocomplete="organization-title"></label>
+  <label>Engineering field<select name="field"><option value="">Choose…</option><option>Mechanical</option><option>Electrical</option><option>Electronics</option><option>Industrial and manufacturing</option><option>Mechatronics and robotics</option><option>Civil and structural</option><option>Chemical and process</option><option>Software</option><option>Other</option></select><small>Fill in your role, your field or both.</small></label>
+  <label class="wide">Message (optional)<textarea name="message" rows="4" maxlength="1000"></textarea></label>
+  <div class="trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <label class="wide check"><input type="checkbox" name="consent" required> <span>I agree that DAFO uses these details to contact me, as described in the <a href="privacy.html" target="_blank">privacy notice</a>.</span></label>
+  <div class="wide"><button class="btn primary" type="submit" disabled>Send</button><p class="formstatus" role="status" aria-live="polite"></p>
+  <noscript><p>This form needs JavaScript. You can write to <a href="mailto:hello@dafo.ai">hello@dafo.ai</a>.</p></noscript></div>
+</form>
+</div></section>
+<footer><div class="wrap foot">
+  <div class="fbrand"><a class="logo" href="index.html"><img src="img/logo.png" alt="" width="28" height="28">Ensemble</a><p>Collaborative. Visual. Engineering.</p><a class="small" href="contact.html">Organizations - call us</a><br><a class="small" href="mailto:hello@dafo.ai">hello@dafo.ai</a><br><a class="small" href="https://www.dafo.ai">www.dafo.ai</a></div>
+  <div><h5>Digital twin</h5><a href="use-cases/factory-digital-twin.html">Factory Digital Twin</a><a href="use-cases/plant-energy.html">Power and Installations</a><a href="use-cases/robot-design.html">Robot Design</a><a href="use-cases/motion-capture.html">Motion Capture</a></div><div><h5>Collaborative</h5><a href="use-cases/design-reviews.html">Design Reviews</a><a href="use-cases/customer-collaboration.html">Customer Collaboration</a><a href="use-cases/supplier-collaboration.html">Supplier Collaboration</a><a href="how-it-works.html#shared">Shared Workspaces</a></div><div><h5>Visual</h5><a href="use-cases/assembly-walkthrough.html">Assembly Walkthrough</a><a href="use-cases/native-cad-files.html">Native CAD Files</a><a href="use-cases/sketch-to-3d.html">Sketch to 3D</a><a href="use-cases/sketch-to-schematic.html">Sketch to Schematic</a><a href="use-cases/showcase-presentations.html">Showcase Presentations</a><a href="use-cases/design-comparison.html">Design Comparison</a></div><div><h5>Engineering</h5><a href="use-cases/drawing-check.html">Drawing Check</a><a href="use-cases/design-simulation.html">Design Simulation</a><a href="use-cases/schematics-and-simulation.html">Schematics and Simulation</a><a href="use-cases/electrical-documentation.html">Electrical Documentation</a><a href="use-cases/manufacturability-analysis.html">Manufacturability Analysis</a><a href="use-cases/cost-reduction.html">Cost Reduction</a><a href="use-cases/versioning.html">Versioning</a><a href="use-cases/compliance-and-audit.html">Compliance and Audit</a></div><div><h5>For teams</h5><a href="roles/design.html">Design</a><a href="roles/manufacturing.html">Manufacturing</a><a href="roles/purchasing.html">Purchasing</a><a href="organizations/enterprise.html">Enterprise</a><a href="organizations/education.html">Education</a><a href="on-premise.html">On-premise</a></div>
+  <div><h5>Product</h5><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="vr-cad-analysis.html">CAD analysis in VR</a><a href="web.html">Web version</a><a href="download.html">Download</a><a href="https://github.com/gabgiani/ensemble-downloads/releases">All releases</a><a href="privacy.html">Website privacy</a></div>
+</div><div class="wrap copy">© 2026 DAFO · Ensemble</div></footer>
+<script src="assets/site.js" defer></script>
+</body></html>

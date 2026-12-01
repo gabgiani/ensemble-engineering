@@ -200,3 +200,18 @@ section[id]{scroll-margin-top:118px}
 .split>.txt:only-child{grid-column:1/-1;max-width:760px}
 .ticks{padding-left:0}
 .ticks.boxed{padding:26px}
+
+/* organizations form */
+.orgform{max-width:760px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.orgform label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px}
+.orgform input,.orgform select,.orgform textarea{font:inherit;font-weight:400;color:var(--text);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.orgform small{font-weight:400;color:var(--mute)}
+.orgform .wide{grid-column:1/-1}
+.orgform .check{flex-direction:row;align-items:flex-start;font-weight:400}
+.orgform .check input{width:auto;margin-top:5px}
+.orgform .check a,.prose a{text-decoration:underline}
+.orgform .trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.orgform button:disabled{opacity:.5;cursor:default}
+.formstatus{margin-top:12px}.formstatus.bad{color:#e0556a}.formstatus.good{color:var(--ok)}
+.prose{max-width:760px}.prose h3{margin:26px 0 8px}
+@media(max-width:700px){.orgform{grid-template-columns:1fr}}

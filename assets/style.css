@@ -234,3 +234,9 @@ section[id]{scroll-margin-top:118px}
   nav.open .mega a b{font-size:15px}
   nav.open .mega-foot{padding:0 0 8px}
 }
+.gallery.nat .fig .shot img{aspect-ratio:auto}
+.gallery+.grid{margin-top:44px}
+/* ---- footer: brand and three short lists */
+.foot{grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px 40px}
+.fbrand a.small{display:block}
+@media(max-width:860px){.foot{grid-template-columns:1fr 1fr}}
